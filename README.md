@@ -38,6 +38,12 @@ Friends and family of all ages have played it, from kids to grandparents. It's a
 3. Choose a word for each power in the Word studio.
 4. Say your Start word and run!
 
+## Built with
+- **three.js** for the 3D world, with a cartoon toon-shaded look, outlines and merged meshes so it runs smoothly on phones
+- **Web Speech API** for "Word mode", where you say your chosen word in any language
+- **Offline voice matching** for "Voice mode": MFCC features and dynamic time warping (DTW) compare what you say against your own recordings, right on the device
+- Plain HTML and JavaScript with no build step, installable as an app (PWA) that works offline
+
 ## Tell us what you think
 Played it? Leave a comment on the [itch.io page](https://pri-p.itch.io/wordpower-rush#comments) and say what you liked, which word you picked, or how it could be better.
 
