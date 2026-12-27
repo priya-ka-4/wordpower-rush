@@ -1,7 +1,7 @@
 <p align="center"><img src="media/logo.png" width="120" alt="WordPower Rush logo"></p>
 
 <h1 align="center">WordPower Rush</h1>
-<p align="center"><b>Say it. Run it. Find the treasure!</b><br>A voice-controlled 3D runner through Hyderabad's old city.</p>
+<p align="center"><b>Say it. Run it. Find the treasure!</b><br>A voice-controlled 3D runner through Hyderabad's old city. Play with your voice, or just tap.</p>
 
 <p align="center">
   <a href="https://pri-p.itch.io/wordpower-rush"><b>▶ Play free on itch.io</b></a> &nbsp;·&nbsp;
@@ -29,6 +29,21 @@ There are no buttons to learn. You pick your own word for every power, **in any 
 - No sign-in, and it works on phones, tablets and computers
 
 Friends and family of all ages have played it, from kids to grandparents. It's a fun way to practise speaking a language, and it's easy for anyone who finds buttons hard to use.
+
+## No mic? Play with your hands 🖐
+You don't have to talk to have fun. Tap **🖐 Play with buttons** on the start screen and use the round on-screen buttons (or the keyboard on a computer). The hint bar tells you which button to tap, and the funny **Telugu meme reactions** still play when you win, fall, overtake or beat a boss. It's perfect for a quiet bus ride, a noisy room, or players who'd rather tap than speak.
+
+| Key | Action |
+|---|---|
+| Space or ↑ | Leap |
+| B | Smash |
+| S or ↓ | Hush |
+| F | Blast |
+| ← / → | Turn left / right |
+| G | Shield |
+| P | Start / pause |
+
+<p align="center"><img src="media/hands_mode.jpg" width="60%" alt="Playing with buttons"></p>
 
 ## Screenshots
 | | |
