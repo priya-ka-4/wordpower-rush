@@ -52,6 +52,8 @@ Friends and family of all ages have played it, from kids to grandparents. It's a
 - **Offline voice matching** for "Voice mode": MFCC features and dynamic time warping (DTW) compare what you say against your own recordings, right on the device
 - **Meme voice**: short lines recorded by the creator, then turned into a cartoon "hero" voice with the WORLD vocoder (pitch and formant shifting), so no real actor's voice is used
 - **Web Audio API** for the dhol and tabla music, and the **Wake Lock API** so the screen stays on while you play
+- **ffmpeg** to trim, balance and speed up the voice clips, and **MediaRecorder** so players can record their own sounds
+- **Automated play-testing** with headless Chrome (Puppeteer): bots play whole levels to tune difficulty, find frame stutters and check that sounds never overlap
 - Plain HTML and JavaScript with no build step, installable as an app (PWA) that works offline
 
 ## Tell us what you think
