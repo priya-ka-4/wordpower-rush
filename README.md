@@ -78,4 +78,4 @@ Played it? Leave a comment on the [itch.io page](https://pri-p.itch.io/wordpower
 There are no accounts and no data is collected. Names, words and progress stay in your browser. In Word mode, your browser's built-in speech recognition (Google in Chrome, Microsoft in Edge) turns speech into text and may send the audio to that company's servers. The game itself never records or stores your voice. Voice mode matches your own recordings on your device and works fully offline.
 
 ---
-<p align="center">Made by <a href="https://github.com/priya-ka-4">Pri</a> with help from an AI assistant.</p>
+<p align="center">Made by <a href="https://github.com/priya-ka-4">Pri</a>.</p>
